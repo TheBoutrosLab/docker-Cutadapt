@@ -1,54 +1,46 @@
-# docker-tool_name
-Template Repository for the Boutros Lab Dockerfiles based on mambaforge base image.
+# docker-Cutadapt
+Boutros Lab Docker image for installing Cutadapt.
 
-The base image is pulled from https://hub.docker.com/r/condaforge/mambaforge
-
-# Documentation
-Docker introduction [here](https://uclahs-cds.atlassian.net/wiki/spaces/BOUTROSLAB/pages/3190419/Docker+Introduction)
-
-Dockerfile Best Practices [here](https://uclahs-cds.atlassian.net/wiki/spaces/BOUTROSLAB/pages/3189770/Dockerfile+Best+Practices)
-
-Docker image versioning standard [here](https://uclahs-cds.atlassian.net/wiki/spaces/BOUTROSLAB/pages/3188472/Docker+image+versioning+standardization)
-
+The base image is pulled from https://hub.docker.com/r/condaforge/miniforge3
 
 # Version
 | Tool | Version |
 |------|---------|
-|tool_name| X.X.X|
-|tool_name_2|X.X.X|
+|Cutadapt| 5.2|
 
 ---
 
 ## Discussions
 
-- [Issue tracker](<link-to-issues-page>) to report errors and enhancement ideas.
-- Discussions can take place in [docker-<tool> Discussions](<link-to-discussions>)
-- [docker-<tool> pull requests](<link-to-pull-requests>) are also open for discussion
+- [Issue tracker](https://github.com/TheBoutrosLab/docker-Cutadapt/issues) to report errors and enhancement ideas.
+- Discussions can take place in [docker-Cutadapt Discussions](https://github.com/TheBoutrosLab/docker-Cutadapt/discussions)
+- [docker-Cutadapt pull requests](https://github.com/TheBoutrosLab/docker-Cutadapt/pulls) are also open for discussion
 
 ---
 
 ## Contributors
 
-Please see list of [Contributors](<link-to-contributors-insights>) at GitHub.
+Please see list of [Contributors](https://github.com/TheBoutrosLab/docker-Cutadapt/graphs/contributors) at GitHub.
 
 ---
 
 ## References
 
-1. Tool specific references can be listed here
+1. [Cutadapt](https://github.com/marcelm/cutadapt)
+2. [Martin M. Cutadapt removes adapter sequences from high-throughput sequencing reads. EMBnet.journal. 2011;17(1):10-12.](https://doi.org/10.14806/ej.17.1.200)
 
 ---
 
 ## License
 
-Author: Name1, Name2
+Author: Yash Patel
 
-[docker repo name] is licensed under the GNU General Public License version 2. See the file LICENSE for the terms of the GNU GPL license.
+`docker-Cutadapt` is licensed under the BSD 3-Clause License. See the file LICENSE for the full terms and conditions of the license.
 
-<one line to give the program's name and a brief idea of what it does.>
+`docker-Cutadapt` provides a Docker image for installing Cutadapt 5.2.
 
-Copyright (C) 2026 Sanford Burnham Prebys Medical Discovery Institute ("Boutros Lab")
+Copyright (c) 2026 Sanford Burnham Prebys Medical Discovery Institute (“Boutros Lab”)
 
-This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the conditions of the BSD 3-Clause License are met.
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+This software is provided “AS IS”, without any express or implied warranties, including, but not limited to, the implied warranties of MERCHANTABILITY and FITNESS FOR A PARTICULAR PURPOSE. See the BSD 3-Clause License for the full disclaimer of warranties and limitations of liability.
